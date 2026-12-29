@@ -1,5 +1,7 @@
 # 檔案庫
 
+> **English summary:** A minimal personal file download hub on GitHub Pages. The home page lists whatever is in `/files` through the GitHub Contents API, so adding a file needs no manifest or build step. Uploading and deleting require the owner's token. Everything in this repository is public.
+
 以 GitHub Pages 架設的個人公開檔案庫。首頁會直接讀取 GitHub Contents API，因此新增檔案後不需要維護清單或執行建置指令。
 
 網站 URL：<https://astonlu.github.io/file-download-hub/>
